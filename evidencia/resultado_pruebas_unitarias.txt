@@ -1,0 +1,38 @@
+test_formato (tests.test_dinero_validaciones.PruebasImporte.test_formato) ... ok
+test_importes_invalidos (tests.test_dinero_validaciones.PruebasImporte.test_importes_invalidos) ... ok
+test_importes_validos (tests.test_dinero_validaciones.PruebasImporte.test_importes_validos) ... ok
+test_none_es_invalido (tests.test_dinero_validaciones.PruebasImporte.test_none_es_invalido) ... ok
+test_titulares_invalidos (tests.test_dinero_validaciones.PruebasTitular.test_titulares_invalidos) ... ok
+test_titulares_validos (tests.test_dinero_validaciones.PruebasTitular.test_titulares_validos) ... ok
+test_botones_deshabilitados_sin_cuenta (tests.test_interfaz_simulada.PruebasInterfazSimulada.test_botones_deshabilitados_sin_cuenta) ... ok
+test_buscar_cuenta_existente (tests.test_interfaz_simulada.PruebasInterfazSimulada.test_buscar_cuenta_existente) ... ok
+test_error_inesperado_no_cierra_la_app (tests.test_interfaz_simulada.PruebasInterfazSimulada.test_error_inesperado_no_cierra_la_app) ... ok
+test_errores_se_muestran_y_conservan_datos (tests.test_interfaz_simulada.PruebasInterfazSimulada.test_errores_se_muestran_y_conservan_datos) ... ok
+test_flujo_completo (tests.test_interfaz_simulada.PruebasInterfazSimulada.test_flujo_completo) ... ok
+test_titular_incompleto_y_cuenta_inexistente (tests.test_interfaz_simulada.PruebasInterfazSimulada.test_titular_incompleto_y_cuenta_inexistente) ... ok
+test_busqueda_invalida (tests.test_servicio.PruebasApertura.test_busqueda_invalida) ... ok
+test_busqueda_por_numero (tests.test_servicio.PruebasApertura.test_busqueda_por_numero) ... ok
+test_cuenta_nueva_inicia_en_cero (tests.test_servicio.PruebasApertura.test_cuenta_nueva_inicia_en_cero) ... ok
+test_inyeccion_sql_se_guarda_como_texto_o_se_rechaza (tests.test_servicio.PruebasApertura.test_inyeccion_sql_se_guarda_como_texto_o_se_rechaza) ... ok
+test_numeros_unicos_y_consecutivos (tests.test_servicio.PruebasApertura.test_numeros_unicos_y_consecutivos) ... ok
+test_titular_incompleto_no_crea_cuenta (tests.test_servicio.PruebasApertura.test_titular_incompleto_no_crea_cuenta) ... ok
+test_centavos_exactos_sin_error_de_flotantes (tests.test_servicio.PruebasOperaciones.test_centavos_exactos_sin_error_de_flotantes) ... ok
+test_cuenta_inexistente (tests.test_servicio.PruebasOperaciones.test_cuenta_inexistente) ... ok
+test_deposito_y_retiro (tests.test_servicio.PruebasOperaciones.test_deposito_y_retiro) ... ok
+test_historial_separado_por_cuenta (tests.test_servicio.PruebasOperaciones.test_historial_separado_por_cuenta) ... ok
+test_importes_invalidos_conservan_saldo_e_historial (tests.test_servicio.PruebasOperaciones.test_importes_invalidos_conservan_saldo_e_historial) ... ok
+test_movimiento_registra_cuenta_tipo_importe_y_fecha (tests.test_servicio.PruebasOperaciones.test_movimiento_registra_cuenta_tipo_importe_y_fecha) ... ok
+test_retiro_con_saldo_cero_es_rechazado (tests.test_servicio.PruebasOperaciones.test_retiro_con_saldo_cero_es_rechazado) ... ok
+test_retiro_exacto_deja_saldo_en_cero (tests.test_servicio.PruebasOperaciones.test_retiro_exacto_deja_saldo_en_cero) ... ok
+test_saldo_insuficiente_conserva_saldo_e_historial (tests.test_servicio.PruebasOperaciones.test_saldo_insuficiente_conserva_saldo_e_historial) ... ok
+test_datos_sobreviven_al_reinicio (tests.test_servicio.PruebasPersistenciaYAtomicidad.test_datos_sobreviven_al_reinicio) ... ok
+test_falla_al_guardar_movimiento_revierte_el_saldo (tests.test_servicio.PruebasPersistenciaYAtomicidad.test_falla_al_guardar_movimiento_revierte_el_saldo)
+Si insertar el movimiento falla, el saldo NO debe quedar cambiado. ... ok
+test_inicializar_esquema_es_idempotente (tests.test_servicio.PruebasPersistenciaYAtomicidad.test_inicializar_esquema_es_idempotente) ... ok
+test_restricciones_de_la_base_protegen_los_datos (tests.test_servicio.PruebasPersistenciaYAtomicidad.test_restricciones_de_la_base_protegen_los_datos)
+Aunque el código fallara, la BD rechaza saldos negativos. ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.121s
+
+OK
