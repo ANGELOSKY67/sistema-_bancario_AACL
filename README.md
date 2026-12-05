@@ -1,5 +1,5 @@
-# Sistema bancario de escritorio
-
+# Sistema bancario de escritorio 
+# Angel Antonio Carranco Lopez 3IRD1MBIS
 Aplicación en **Python + Tkinter + SQLite** (solo biblioteca estándar, sin dependencias
 externas). Permite abrir cuentas, depositar, retirar, consultar el saldo y ver el historial
 de movimientos. **Todos los datos son ficticios.**
